@@ -1,0 +1,29 @@
+# Data never goes into git. Explain how to get it in data/README.md instead.
+data/*
+!data/README.md
+
+# Secrets: API keys, passwords, tokens.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large model and inference files, like saved ArviZ traces. Regenerate them or store them outside git.
+*.nc
+*.pkl
+*.pt
+*.ckpt
+
+# macOS
+.DS_Store
