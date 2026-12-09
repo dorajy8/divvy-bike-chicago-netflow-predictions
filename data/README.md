@@ -60,6 +60,7 @@ This is enough to fit and score models.
 | `rule5_*.png`, `rule5_summary.csv` | `plot_rule5.py` | Departures after heavy outflow (rule 5 check), June–August. |
 | `preds/<split>/preds_<model>_<protocol>.csv` | each model in `models/` | Forecasts with columns station, ts, p, y. `models/evaluate.py` scores them. |
 | `m1_choice.json` | `models/m1.py` | The M1 model and settings picked on September. |
+| `logreg_choice.json` | `models/logreg.py` | The logistic regression baseline's C picked on September. |
 
 The `split` column in `hourly.parquet` marks train (June–August), val (September) and test (October).
 Don't look at October results until every model is tuned on September.
@@ -68,8 +69,10 @@ To fit models you also need `pip install scikit-learn xgboost`. Then:
 
 ```sh
 python models/m1.py          # tune M1 on September, write September predictions
+python models/logreg.py      # tune the logistic regression baseline on September
 python models/evaluate.py val         # score every September prediction file
 python models/m1.py --final  # refit on June-September, write October predictions
+python models/logreg.py --final
 ```
 
 ## Cleaning, in short
