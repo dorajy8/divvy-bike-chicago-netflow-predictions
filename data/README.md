@@ -64,7 +64,7 @@ This is enough to fit and score models.
 The `split` column in `hourly.parquet` marks train (June–August), val (September) and test (October).
 Don't look at October results until every model is tuned on September.
 
-To fit models you also need `pip install scikit-learn xgboost`. Then:
+To fit models you also need `pip install scikit-learn xgboost`, and `pip install pymc` for `models/glm.py`. Then:
 
 ```sh
 python models/m1.py          # tune M1 on September, write September predictions
