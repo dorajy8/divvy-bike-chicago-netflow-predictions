@@ -34,10 +34,10 @@ The Bayesian models' extra value is their uncertainty and how easy they are to i
 
 <!-- At the end of the quarter, each team member adds their own line in their own pull request. -->
 
-- Sharon Lee ([@](https://github.com/<sharon-lee78>)): <Built M2 and M3 bayesian models, evaluated against baseline models, Presentation slides >
-- Emily Xue ([@](https://github.com/<emilyxue003>)):
+- Sharon Lee (@https://github.com/<sharon-lee78>): <Built M2 and M3 bayesian models, evaluated against baseline models, Presentation slides >
+- Emily Xue ([@https://github.com/<emilyxue003>):
 <Built Bayesian GLM and HMM models, evaluated against baseline models, Presentation slides >
-- Dora Jiayue Li ([@](https://github.com/<dorajy8>)):
+- Dora Jiayue Li ([@https://github.com/<dorajy8>):
 <Data Extraction, Cleaning, Transformation, XG boost & Logistic Baseline models, Presentation slides >
 
 ## Getting started
